@@ -1,6 +1,6 @@
 cask "kvotar" do
-  version "0.3.0-beta.11,20"
-  sha256 "29b7de01a7cedb3ece326d106e2a48413914a06123c0c842555f547744d5ddcb"
+  version "0.3.0-beta.12,21"
+  sha256 "46f84799b80a33815ad1fbfa2749be00f0e72494436d0dc8c076067ecb999b55"
 
   url "https://updates.kvotar.com/builds/Kvotar-#{version.csv.first}-build.#{version.csv.second}-macos-universal.zip"
   name "Kvotar"
